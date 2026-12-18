@@ -1,0 +1,11 @@
+Order Ref,Order Date,Gross Amount,Units Sold,Is Priority,Category Code
+ORD-01,2026-01-10,$1250.50,12,true,A10
+ORD-02,2026-01-11,980.00,8,false,A20
+ORD-03,2026-01-12,pending,5,yes,B10
+ORD-04,01/15/2026,1420.75,15,no,A10
+ORD-05,2026-01-18,$2100.00,twenty,1,C30
+ORD-06,2026-01-20,765.25,7,0,B10
+ORD-07,not_a_date,1100.00,11,true,A20
+ORD-08,2026-01-25,845.60,9,false,C30
+ORD-09,2026-02-01,$3150.00,25,true,A10
+ORD-10,2026-02-03,499.99,4,false,B20

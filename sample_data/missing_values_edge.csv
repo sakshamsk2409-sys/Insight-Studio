@@ -1,0 +1,13 @@
+Record ID,Region Name,Constant Flag,Notes,Score Value,Last Contact
+1001,North,ACTIVE,Completed onboarding,88.5,2026-01-05
+1002,South,ACTIVE,,92.0,2026-01-08
+1003,,ACTIVE,Follow up needed,,2026-01-12
+1004,East,ACTIVE,,,
+1005,West,ACTIVE,VIP account,76.3,2026-01-18
+1006,North,ACTIVE,N/A,81.2,2026-01-22
+1007,,ACTIVE,,69.4,
+1008,South,ACTIVE,Annual review,,2026-02-01
+1009,East,ACTIVE,null,95.1,2026-02-04
+1010,North,ACTIVE,,84.0,2026-02-09
+1011,West,ACTIVE,Pending verification,,2026-02-14
+1012,,ACTIVE,,,2026-02-19

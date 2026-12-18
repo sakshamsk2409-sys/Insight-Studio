@@ -1,0 +1,91 @@
+Customer ID,Signup Date,Country,Plan Tier,Monthly Spend,Active Users,Support Tickets,Churned
+CUST-501,2024-01-09,India,Enterprise,1350.68,130,9,false
+CUST-502,2024-08-10,United States,Starter,38.8,6,12,true
+CUST-503,2024-05-23,United Kingdom,Growth,235.86,30,0,false
+CUST-504,2025-11-05,Germany,Starter,65.24,5,12,true
+CUST-505,2024-09-02,Canada,Growth,323.85,17,2,false
+CUST-506,2025-08-05,Canada,Growth,209.47,6,1,true
+CUST-507,2024-08-08,United States,Starter,95.41,7,6,true
+CUST-508,2025-07-03,India,Enterprise,1035.7,64,8,false
+CUST-509,2025-08-23,Australia,Enterprise,2491.89,87,1,false
+CUST-510,2024-04-28,Canada,Enterprise,2592.98,28,11,true
+CUST-511,2024-01-12,United Kingdom,Growth,332.05,11,2,false
+CUST-512,2024-10-02,Australia,Starter,83.0,5,4,false
+CUST-513,2025-08-13,Australia,Starter,63.73,3,4,false
+CUST-514,2025-08-10,Australia,Enterprise,856.04,36,7,false
+CUST-515,2024-06-02,United Kingdom,Starter,67.7,7,3,false
+CUST-516,2024-11-23,Germany,Starter,69.01,1,12,true
+CUST-517,2025-06-12,United States,Growth,311.78,16,8,true
+CUST-518,2025-04-12,United States,Growth,346.33,20,9,true
+CUST-519,2025-05-20,United Kingdom,Enterprise,1426.05,129,0,false
+CUST-520,2024-12-20,Australia,Enterprise,853.44,213,11,false
+CUST-521,2024-07-29,India,Starter,58.39,3,1,true
+CUST-522,2024-08-25,India,Growth,279.37,24,8,true
+CUST-523,2024-05-16,Australia,Growth,347.74,13,4,false
+CUST-524,2025-02-06,Australia,Enterprise,1398.99,174,1,false
+CUST-525,2024-06-17,Canada,Growth,191.26,20,7,false
+CUST-526,2024-05-02,United States,Starter,85.53,1,2,true
+CUST-527,2024-09-11,Germany,Growth,386.01,6,7,false
+CUST-528,2025-07-17,United Kingdom,Starter,61.34,1,2,false
+CUST-529,2025-02-14,Germany,Enterprise,2218.46,44,0,false
+CUST-530,2024-07-21,Australia,Growth,181.19,9,7,true
+CUST-531,2025-08-10,Canada,Enterprise,2455.55,79,2,false
+CUST-532,2025-04-01,United Kingdom,Starter,71.99,8,7,true
+CUST-533,2024-10-13,Canada,Starter,58.35,4,12,true
+CUST-534,2024-01-20,Canada,Enterprise,1989.0,94,2,true
+CUST-535,2025-09-03,United Kingdom,Starter,91.7,8,12,true
+CUST-536,2025-08-21,United Kingdom,Starter,36.01,1,9,true
+CUST-537,2025-02-01,Germany,Starter,41.33,6,0,false
+CUST-538,2024-12-26,India,Enterprise,2816.24,104,2,false
+CUST-539,2024-04-02,United States,Starter,71.12,6,3,false
+CUST-540,2024-12-14,Australia,Starter,93.31,1,11,true
+CUST-541,2024-05-25,United States,Enterprise,1727.94,50,5,false
+CUST-542,2024-05-19,United Kingdom,Enterprise,3107.56,206,8,false
+CUST-543,2025-09-20,Germany,Starter,75.59,5,11,true
+CUST-544,2024-01-02,Australia,Enterprise,3118.18,179,5,false
+CUST-545,2025-09-18,United Kingdom,Enterprise,1180.51,113,5,false
+CUST-546,2024-03-31,Australia,Enterprise,1899.58,88,11,true
+CUST-547,2024-09-19,United States,Enterprise,2571.57,130,7,false
+CUST-548,2024-12-25,India,Growth,316.82,11,1,false
+CUST-549,2024-02-04,Germany,Starter,51.31,3,2,false
+CUST-550,2025-07-14,United States,Growth,363.78,19,2,false
+CUST-551,2025-03-20,United Kingdom,Starter,36.09,5,4,false
+CUST-552,2024-02-20,Canada,Enterprise,978.09,47,4,false
+CUST-553,2025-10-02,India,Growth,158.01,8,1,false
+CUST-554,2025-02-11,Canada,Growth,241.75,11,6,false
+CUST-555,2025-04-01,United States,Growth,241.19,10,11,true
+CUST-556,2025-11-14,United States,Starter,75.77,4,6,false
+CUST-557,2025-03-04,India,Enterprise,2921.89,45,6,false
+CUST-558,2024-02-05,India,Enterprise,2442.21,218,7,false
+CUST-559,2024-06-20,United Kingdom,Starter,37.83,7,2,false
+CUST-560,2024-09-21,Germany,Enterprise,1762.03,108,4,false
+CUST-561,2024-01-13,Australia,Enterprise,1114.42,170,9,false
+CUST-562,2024-04-12,United States,Enterprise,2888.57,130,4,false
+CUST-563,2025-05-12,India,Enterprise,1796.99,126,5,false
+CUST-564,2024-02-20,Australia,Growth,462.96,15,7,false
+CUST-565,2024-04-10,United Kingdom,Starter,50.03,6,6,false
+CUST-566,2024-04-01,United Kingdom,Growth,437.39,32,8,true
+CUST-567,2024-06-11,United States,Growth,290.18,11,3,false
+CUST-568,2024-09-12,United States,Growth,275.13,32,8,true
+CUST-569,2025-02-10,Australia,Starter,76.68,8,9,true
+CUST-570,2025-07-18,Germany,Growth,462.07,15,6,true
+CUST-571,2025-08-08,United Kingdom,Starter,74.32,7,12,true
+CUST-572,2025-11-29,United States,Growth,375.58,13,9,true
+CUST-573,2024-11-08,Australia,Enterprise,1734.72,89,3,false
+CUST-574,2025-11-24,India,Enterprise,2052.06,190,9,false
+CUST-575,2024-11-01,Australia,Starter,62.72,6,4,false
+CUST-576,2025-10-29,Germany,Starter,39.5,7,10,true
+CUST-577,2024-05-23,Australia,Starter,74.88,7,11,true
+CUST-578,2024-02-06,India,Enterprise,1656.44,161,10,false
+CUST-579,2025-11-18,Germany,Enterprise,2395.39,49,7,true
+CUST-580,2024-09-21,Australia,Enterprise,2447.32,47,3,false
+CUST-581,2024-11-10,Canada,Growth,353.95,21,10,true
+CUST-582,2025-08-20,India,Enterprise,2026.12,101,6,true
+CUST-583,2024-06-03,United Kingdom,Starter,52.99,8,11,true
+CUST-584,2024-07-03,United States,Growth,494.32,6,4,false
+CUST-585,2024-06-21,India,Starter,63.27,7,6,false
+CUST-586,2025-05-03,Canada,Starter,31.64,1,12,true
+CUST-587,2025-06-27,United Kingdom,Starter,76.37,6,1,false
+CUST-588,2025-08-25,Germany,Starter,33.57,8,9,true
+CUST-589,2025-06-20,Germany,Growth,497.42,17,3,false
+CUST-590,2025-02-17,United States,Starter,44.7,1,2,true

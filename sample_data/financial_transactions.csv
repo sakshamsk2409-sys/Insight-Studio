@@ -1,0 +1,111 @@
+Transaction ID,Transaction Date,Account Type,Merchant,Category,Amount,Fee,Status,Risk Score
+TX-9001,2026-04-07 10:00:00,Corporate Checking,CloudHost Inc,Infrastructure,233.98,4.51,Completed,26.4
+TX-9002,2026-03-29 14:00:00,Operations Card,Metro Travel,Travel,971.67,17.79,Completed,41.2
+TX-9003,2026-05-01 14:00:00,Corporate Checking,Apex Office,Operations,36.39,0.96,Completed,8.8
+TX-9004,2026-02-09 16:00:00,Treasury,Prime Telecom,Utilities,316.51,6.0,Completed,14.7
+TX-9005,2026-04-21 01:00:00,Operations Card,Apex Office,Operations,57.69,1.34,Pending,23.6
+TX-9006,2026-04-06 14:00:00,Treasury,Apex Office,Operations,1410.66,25.69,Pending,43.0
+TX-9007,2026-04-13 16:00:00,Treasury,CloudHost Inc,Infrastructure,483.31,9.0,Flagged,36.5
+TX-9008,2026-01-24 17:00:00,Treasury,Apex Office,Operations,132.56,2.69,Completed,10.8
+TX-9009,2026-03-19 22:00:00,Treasury,Global Logistics,Shipping,518.96,9.64,Completed,30.6
+TX-9010,2026-04-27 11:00:00,Operations Card,Metro Travel,Travel,461.03,8.6,Completed,34.9
+TX-9011,2026-01-19 19:00:00,Operations Card,Metro Travel,Travel,651.07,12.02,Pending,39.4
+TX-9012,2026-01-05 19:00:00,Corporate Checking,TechSupply Co,Equipment,292.1,5.56,Pending,26.1
+TX-9013,2026-03-15 04:00:00,Operations Card,Apex Office,Operations,210.77,4.09,Completed,29.1
+TX-9014,2026-01-04 23:00:00,Corporate Checking,Metro Travel,Travel,453.46,8.46,Completed,17.4
+TX-9015,2026-02-03 22:00:00,Treasury,Global Logistics,Shipping,1168.91,21.34,Completed,31.4
+TX-9016,2026-01-10 14:00:00,Corporate Checking,TechSupply Co,Equipment,301.0,5.72,Completed,23.9
+TX-9017,2026-04-01 02:00:00,Operations Card,Prime Telecom,Utilities,208.02,4.04,Completed,22.8
+TX-9018,2026-04-29 22:00:00,Operations Card,Global Logistics,Shipping,831.38,15.26,Completed,44.6
+TX-9019,2026-04-12 04:00:00,Corporate Checking,Metro Travel,Travel,117.82,2.42,Flagged,6.1
+TX-9020,2026-04-24 02:00:00,Corporate Checking,Apex Office,Operations,189.52,3.71,Pending,17.7
+TX-9021,2026-04-09 13:00:00,Operations Card,CloudHost Inc,Infrastructure,141.6,2.85,Completed,14.6
+TX-9022,2026-03-29 16:00:00,Treasury,Global Logistics,Shipping,430.03,8.04,Completed,21.1
+TX-9023,2026-04-27 01:00:00,Corporate Checking,Prime Telecom,Utilities,173.93,3.43,Completed,27.5
+TX-9024,2026-01-29 11:00:00,Operations Card,Apex Office,Operations,673.66,12.43,Flagged,23.0
+TX-9025,2026-03-22 09:00:00,Operations Card,Prime Telecom,Utilities,804.72,14.78,Flagged,42.9
+TX-9026,2026-01-20 05:00:00,Operations Card,Prime Telecom,Utilities,782.67,14.39,Flagged,19.8
+TX-9027,2026-04-21 00:00:00,Corporate Checking,CloudHost Inc,Infrastructure,208.42,4.05,Flagged,15.4
+TX-9028,2026-03-23 00:00:00,Treasury,TechSupply Co,Equipment,402.03,7.54,Completed,21.7
+TX-9029,2026-04-14 21:00:00,Treasury,Apex Office,Operations,262.34,5.02,Completed,17.3
+TX-9030,2026-03-03 14:00:00,Corporate Checking,Apex Office,Operations,419.71,7.85,Completed,28.4
+TX-9031,2026-04-21 11:00:00,Treasury,Global Logistics,Shipping,757.32,13.93,Completed,26.2
+TX-9032,2026-03-01 03:00:00,Treasury,Metro Travel,Travel,214.66,4.16,Completed,28.8
+TX-9033,2026-04-21 19:00:00,Treasury,Global Logistics,Shipping,503.42,9.36,Completed,24.5
+TX-9034,2026-03-07 14:00:00,Treasury,Apex Office,Operations,328.83,6.22,Pending,20.5
+TX-9035,2026-01-31 06:00:00,Operations Card,Apex Office,Operations,125.25,2.55,Flagged,25.1
+TX-9036,2026-03-25 21:00:00,Treasury,Apex Office,Operations,478.51,8.91,Pending,14.8
+TX-9037,2026-02-03 23:00:00,Treasury,Metro Travel,Travel,233.85,4.51,Flagged,19.7
+TX-9038,2026-02-16 17:00:00,Treasury,CloudHost Inc,Infrastructure,240.03,4.62,Flagged,12.8
+TX-9039,2026-03-21 21:00:00,Operations Card,CloudHost Inc,Infrastructure,380.22,7.14,Completed,14.1
+TX-9040,2026-03-07 12:00:00,Operations Card,CloudHost Inc,Infrastructure,202.38,3.94,Pending,8.6
+TX-9041,2026-04-25 16:00:00,Corporate Checking,Apex Office,Operations,877.72,16.1,Pending,45.8
+TX-9042,2026-04-05 09:00:00,Operations Card,Apex Office,Operations,338.0,6.38,Pending,25.8
+TX-9043,2026-02-08 15:00:00,Corporate Checking,Apex Office,Operations,246.5,4.74,Pending,20.5
+TX-9044,2026-04-12 23:00:00,Operations Card,TechSupply Co,Equipment,82.19,1.78,Flagged,16.4
+TX-9045,2026-04-03 01:00:00,Operations Card,Metro Travel,Travel,83.82,1.81,Flagged,21.4
+TX-9046,2026-02-18 04:00:00,Operations Card,Global Logistics,Shipping,235.34,4.54,Completed,15.9
+TX-9047,2026-04-10 19:00:00,Treasury,TechSupply Co,Equipment,1089.33,19.91,Flagged,31.3
+TX-9048,2026-02-11 21:00:00,Treasury,Prime Telecom,Utilities,289.05,5.5,Flagged,15.8
+TX-9049,2026-04-09 23:00:00,Operations Card,TechSupply Co,Equipment,624.73,11.55,Pending,19.8
+TX-9050,2026-02-01 08:00:00,Operations Card,Apex Office,Operations,212.83,4.13,Completed,22.4
+TX-9051,2026-03-04 10:00:00,Treasury,Apex Office,Operations,1374.03,25.03,Completed,40.2
+TX-9052,2026-03-15 21:00:00,Operations Card,Metro Travel,Travel,906.16,16.61,Completed,45.6
+TX-9053,2026-04-13 04:00:00,Treasury,CloudHost Inc,Infrastructure,104.89,2.19,Completed,25.6
+TX-9054,2026-03-25 08:00:00,Operations Card,Metro Travel,Travel,147.41,2.95,Completed,7.0
+TX-9055,2026-03-20 23:00:00,Operations Card,Global Logistics,Shipping,99.05,2.08,Flagged,8.0
+TX-9056,2026-01-30 01:00:00,Corporate Checking,Metro Travel,Travel,201.01,3.92,Completed,5.0
+TX-9057,2026-03-12 05:00:00,Treasury,TechSupply Co,Equipment,316.24,5.99,Completed,15.6
+TX-9058,2026-03-24 01:00:00,Corporate Checking,TechSupply Co,Equipment,422.52,7.91,Completed,33.0
+TX-9059,2026-01-23 13:00:00,Corporate Checking,CloudHost Inc,Infrastructure,1179.67,21.53,Pending,33.0
+TX-9060,2026-04-06 09:00:00,Corporate Checking,CloudHost Inc,Infrastructure,150.86,3.02,Completed,10.7
+TX-9061,2026-03-24 17:00:00,Operations Card,Metro Travel,Travel,333.27,6.3,Completed,16.3
+TX-9062,2026-04-04 14:00:00,Operations Card,Apex Office,Operations,231.19,4.46,Completed,9.9
+TX-9063,2026-04-20 20:00:00,Treasury,Metro Travel,Travel,338.94,6.4,Completed,12.8
+TX-9064,2026-01-18 15:00:00,Treasury,Global Logistics,Shipping,96.04,2.03,Pending,21.1
+TX-9065,2026-02-12 09:00:00,Operations Card,TechSupply Co,Equipment,384.67,7.22,Completed,26.6
+TX-9066,2026-01-08 21:00:00,Corporate Checking,Metro Travel,Travel,200.0,3.9,Flagged,27.9
+TX-9067,2026-04-24 22:00:00,Treasury,TechSupply Co,Equipment,145.3,2.92,Completed,27.4
+TX-9068,2026-03-03 04:00:00,Treasury,TechSupply Co,Equipment,1102.08,20.14,Flagged,49.3
+TX-9069,2026-04-07 17:00:00,Operations Card,Global Logistics,Shipping,1170.05,21.36,Flagged,49.9
+TX-9070,2026-01-11 16:00:00,Treasury,Prime Telecom,Utilities,464.64,8.66,Flagged,14.0
+TX-9071,2026-04-17 17:00:00,Operations Card,Global Logistics,Shipping,376.92,7.08,Completed,30.4
+TX-9072,2026-02-26 03:00:00,Operations Card,Global Logistics,Shipping,636.0,11.75,Flagged,26.4
+TX-9073,2026-01-08 14:00:00,Corporate Checking,Prime Telecom,Utilities,244.83,4.71,Flagged,17.4
+TX-9074,2026-04-14 09:00:00,Operations Card,CloudHost Inc,Infrastructure,137.65,2.78,Completed,17.8
+TX-9075,2026-01-06 13:00:00,Treasury,TechSupply Co,Equipment,179.64,3.53,Pending,13.7
+TX-9076,2026-04-25 12:00:00,Treasury,Metro Travel,Travel,180.34,3.55,Flagged,7.7
+TX-9077,2026-04-21 11:00:00,Corporate Checking,Global Logistics,Shipping,1157.17,21.13,Completed,46.0
+TX-9078,2026-01-29 00:00:00,Corporate Checking,Apex Office,Operations,3773.28,68.22,Pending,99.0
+TX-9079,2026-04-16 07:00:00,Corporate Checking,Metro Travel,Travel,237.96,4.58,Completed,6.5
+TX-9080,2026-03-26 13:00:00,Operations Card,CloudHost Inc,Infrastructure,215.01,4.17,Flagged,6.0
+TX-9081,2026-03-18 21:00:00,Operations Card,CloudHost Inc,Infrastructure,269.14,5.14,Completed,10.0
+TX-9082,2026-02-07 07:00:00,Operations Card,Prime Telecom,Utilities,164.78,3.27,Completed,9.9
+TX-9083,2026-04-23 04:00:00,Operations Card,Prime Telecom,Utilities,178.44,3.51,Completed,18.2
+TX-9084,2026-03-17 23:00:00,Corporate Checking,TechSupply Co,Equipment,614.85,11.37,Completed,39.1
+TX-9085,2026-05-01 20:00:00,Operations Card,Metro Travel,Travel,631.27,11.66,Pending,25.4
+TX-9086,2026-02-08 12:00:00,Corporate Checking,Prime Telecom,Utilities,251.8,4.83,Completed,27.5
+TX-9087,2026-01-19 14:00:00,Corporate Checking,Prime Telecom,Utilities,262.16,5.02,Flagged,9.6
+TX-9088,2026-02-01 08:00:00,Corporate Checking,Apex Office,Operations,506.92,9.42,Completed,21.6
+TX-9089,2026-03-19 19:00:00,Corporate Checking,CloudHost Inc,Infrastructure,43.8,1.09,Flagged,6.5
+TX-9090,2026-01-27 10:00:00,Treasury,CloudHost Inc,Infrastructure,190.69,3.73,Completed,23.2
+TX-9091,2026-04-07 15:00:00,Corporate Checking,TechSupply Co,Equipment,404.49,7.58,Completed,23.5
+TX-9092,2026-04-10 09:00:00,Treasury,Metro Travel,Travel,358.2,6.75,Completed,17.6
+TX-9093,2026-04-23 15:00:00,Treasury,CloudHost Inc,Infrastructure,1779.89,32.34,Completed,65.6
+TX-9094,2026-02-17 10:00:00,Treasury,CloudHost Inc,Infrastructure,373.89,7.03,Completed,9.4
+TX-9095,2026-03-12 18:00:00,Operations Card,TechSupply Co,Equipment,284.25,5.42,Completed,12.6
+TX-9096,2026-03-14 07:00:00,Treasury,Prime Telecom,Utilities,704.47,12.98,Completed,36.0
+TX-9097,2026-03-04 23:00:00,Operations Card,TechSupply Co,Equipment,324.58,6.14,Completed,12.0
+TX-9098,2026-04-03 17:00:00,Treasury,Global Logistics,Shipping,1347.28,24.55,Completed,45.4
+TX-9099,2026-04-18 02:00:00,Operations Card,CloudHost Inc,Infrastructure,661.54,12.21,Completed,17.6
+TX-9100,2026-01-20 00:00:00,Corporate Checking,Prime Telecom,Utilities,307.26,5.83,Flagged,30.2
+TX-9101,2026-03-26 15:00:00,Corporate Checking,CloudHost Inc,Infrastructure,359.42,6.77,Completed,21.9
+TX-9102,2026-02-05 17:00:00,Treasury,CloudHost Inc,Infrastructure,334.06,6.31,Pending,28.2
+TX-9103,2026-04-27 05:00:00,Corporate Checking,CloudHost Inc,Infrastructure,347.1,6.55,Flagged,21.5
+TX-9104,2026-04-15 11:00:00,Treasury,Metro Travel,Travel,303.79,5.77,Completed,14.8
+TX-9105,2026-04-16 02:00:00,Operations Card,TechSupply Co,Equipment,513.95,9.55,Pending,21.8
+TX-9106,2026-03-02 01:00:00,Operations Card,CloudHost Inc,Infrastructure,464.71,8.66,Pending,27.3
+TX-9107,2026-02-12 18:00:00,Corporate Checking,Prime Telecom,Utilities,765.26,14.07,Flagged,30.3
+TX-9108,2026-01-06 02:00:00,Operations Card,Apex Office,Operations,1356.23,24.71,Completed,37.0
+TX-9109,2026-04-19 10:00:00,Corporate Checking,Global Logistics,Shipping,568.17,10.53,Pending,36.9
+TX-9110,2026-02-08 05:00:00,Operations Card,Global Logistics,Shipping,654.56,12.08,Flagged,24.0

@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #080808;
+    color: #ffffff;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+
+  * {
+    border-color: #303036;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #080808;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #303036;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #484852;
+  }
+}
+
+.btn-purple {
+  background: linear-gradient(135deg, #854dff 0%, #6b21e8 100%);
+  box-shadow: 0 0 16px rgba(133, 77, 255, 0.24);
+}
+.btn-purple:hover:not(:disabled) {
+  background: linear-gradient(135deg, #9464ff 0%, #7c3aed 100%);
+  box-shadow: 0 0 22px rgba(133, 77, 255, 0.36);
+}
